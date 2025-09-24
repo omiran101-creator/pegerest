@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>لوحة المستخدم - أكاديمية البرمجة</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- <script src="script.js"></script>
+  <script>
+  function changeText() {
+    document.getElementById("hoverText").innerHTML = "استعراض";
+  }
+
+  function resetText() {
+    document.getElementById("hoverText");
+  }
+</script> -->
+
+</head>
+<body>
+
+  <header>
+    <h1>لوحة المستخدم</h1>
+    <p>مرحباً بك في حسابك الشخصي</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="courses.html">دوراتي</a></li>
+      <li><a href="services.html">الخدمات</a></li>
+      <li><a href="contact.html">الدعم</a></li>
+      <li><a href="login.html">تسجيل الخروج</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>معلومات الحساب</h2>
+      <p><strong>الاسم:</strong> محمد أحمد</p>
+      <p><strong>البريد الإلكتروني:</strong> user@example.com</p>
+      <p><strong>الدورات المسجلة:</strong></p>
+      <ul>
+        <li>دورة HTML وCSS</li>
+        <li>JavaScript من الصفر</li>
+        <li>أساسيات بايثون</li>
+      </ul>
+      <a id="hoverText" onmouseover="changeText()" onmouseout="resetText()",href="courses.html" class="btn">استعراض كل الدورات</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 أكاديمية البرمجة. جميع الحقوق محفوظة.</p>
+  </footer>
+
+</body>
+</html>
